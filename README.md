@@ -2,7 +2,7 @@
 
 > When a message collects a set number of ⭐ reactions, the bot copies it to a starboard channel with the author, a jump link and the first attached image, keeps the count updated live, and removes it if it drops below the threshold. One /starboard command configures it.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/starboard-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/starboard_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/starboard-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/starboard_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -40,6 +40,6 @@ node index.js
 لما رسالة تجمع عدد معين من تفاعلات ⭐ ينسخها البوت تلقائياً لروم «لوحة النجوم» مع صورة صاحبها ورابط الرسالة وأول صورة مرفقة، ويحدّث العدد مباشرة، ولو نزلت تحت الحد تنشال. تضبطه بأمر واحد /starboard.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/starboard-bot/releases)
